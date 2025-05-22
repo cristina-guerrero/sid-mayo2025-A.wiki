@@ -1,2 +1,2 @@
 Bienvenidos a la pagina de la materia de sistemas informaticos disribuidos 
-mayo-agosto 20025
+mayo-agosto 2025
